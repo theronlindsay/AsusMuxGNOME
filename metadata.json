@@ -3,7 +3,8 @@
   "name": "ASUS GPU Switcher",
   "description": "A quick settings menu to switch between ASUS Laptop GPU modes. Requires asusctl and asus-armoury driver!",
   "shell-version": [
-    "49"
+    "49",
+    "50"
   ],
   "url": "https://github.com/theronlindsay/AsusMuxGNOME"
 }

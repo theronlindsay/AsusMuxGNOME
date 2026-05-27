@@ -1,0 +1,10 @@
+{
+  "packages": [
+    "/home/theron/AsusMuxGNOME"
+  ]
+  ,
+  "exclude": [
+    "**/.git/**",
+    "**/.git"
+  ]
+}
